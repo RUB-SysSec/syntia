@@ -108,7 +108,7 @@ Each list in `samples` defines the observed I/O pairs in one sampling step. Befo
 python2 scripts/transform_manual_sampling_io_pairs.py manually_crafted.json sampling.json
 ```
 
-The, we can synthesize it as usual and obtain
+Then, we can synthesize it as usual and obtain
 
 ```
 {
